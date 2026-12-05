@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.audio.radio.x.nz" name="Radio X NZ" provider-name="thenib" version="1.0.5">
+  <requires>
+    <import addon="script.module.slyguy" version="0.84.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>audio</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en">Radio X New Zealand</summary>
+    <description lang="en">Listen to Radio X New Zealand with a remotely maintained stream URL</description>
+    <reuselanguageinvoker>true</reuselanguageinvoker>
+    <platform>all</platform>
+    <license>MIT</license>
+    <website>https://github.com/thenib/kodi-radio-nz</website>
+    <news>Update the Radio X host description.</news>
+    <assets>
+      <icon>icon-radio-x-joe-dirt.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>

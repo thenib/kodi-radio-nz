@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="repository.thenib.kodi.radio.nz" name="Radio X NZ Repository" provider-name="thenib" version="1.0.0">
+  <extension point="xbmc.addon.repository" name="Radio X NZ Repository">
+    <dir>
+      <info compressed="false">https://thenib.github.io/kodi-radio-nz/radio-x-addons.xml</info>
+      <checksum>https://thenib.github.io/kodi-radio-nz/radio-x-addons.xml.md5</checksum>
+      <datadir zip="true">https://thenib.github.io/kodi-radio-nz/zips/</datadir>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Fresh repository for the Radio X NZ add-on</summary>
+    <description lang="en_GB">A standalone Radio X add-on with a remotely correctable stream URL.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
