@@ -21,7 +21,7 @@
     </assets>
   </extension>
 </addon>
-<addon id="repository.thenib.kodi.radio.nz" name="Radio X NZ Repository" provider-name="thenib" version="1.0.1">
+<addon id="repository.thenib.kodi.radio.nz" name="Radio X NZ Repository" provider-name="thenib" version="1.0.2">
   <extension point="xbmc.addon.repository" name="Radio X NZ Repository">
     <dir>
       <info compressed="false">https://raw.githubusercontent.com/thenib/kodi-radio-nz/main/docs/radio-x-addons.xml</info>
