@@ -53,6 +53,14 @@ class AddonTests(unittest.TestCase):
         dependencies = [node.attrib['addon'] for node in root.findall('./requires/import')]
         self.assertEqual(['xbmc.python'], dependencies)
 
+    def test_source_page_uses_raw_github_installer(self):
+        source_page = (PROJECT_DIR / 'site-index.html').read_text(encoding='utf-8')
+        expected_url = (
+            'https://raw.githubusercontent.com/thenib/kodi-radio-nz/'
+            'main/docs/repository.thenib.kodi.radio.nz.zip'
+        )
+        self.assertIn('href="{}"'.format(expected_url), source_page)
+
     def test_home_lists_one_playable_station(self):
         self.module.main(['plugin://plugin.audio.radio.x.nz/', '7', ''])
 
