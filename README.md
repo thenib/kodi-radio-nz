@@ -10,9 +10,11 @@ is used when the remote file is unavailable.
 
 ## Requirements
 
-- Kodi with the SlyGuy repository installed
-- `script.module.slyguy` 0.84.0 or newer
+- Kodi 19 or newer
 - Python 3.8 or newer for local testing and packaging
+
+The add-on has no external add-on or repository dependencies. It uses only
+Kodi's built-in Python runtime and Python standard-library modules.
 
 ## Install on Kodi
 
@@ -21,7 +23,7 @@ is used when the remote file is unavailable.
 2. Open **Settings > Add-ons > Install from zip file** and select that source.
 3. Install `repository.thenib.kodi.radio.nz.zip`.
 4. Choose **Install from repository > Radio X NZ Repository > Music
-   add-ons > Radio X NZ**.
+   add-ons > Radio X NZ**. No other repository or add-on is required.
 
 ## Test and build
 
@@ -40,6 +42,3 @@ The add-on source is under `plugin.audio.radio.x.nz/`. Repository add-on source
 is under `repository.thenib.kodi.radio.nz/`. Deploy the generated `site/` directory
 to the public repository's `docs/` directory. No credentials or private
 configuration belong in either repository.
-
-The original SlyGuy add-ons are available from
-<https://github.com/matthuisman/slyguy.addons>.

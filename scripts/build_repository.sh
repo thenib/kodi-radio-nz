@@ -27,6 +27,7 @@ cp "$project_dir/$repository_id/fanart.jpg" "$site_dir/zips/$repository_id/fanar
 {
     printf '%s\n' '<?xml version="1.0" encoding="UTF-8"?>' '<addons>'
     sed '1d' "$project_dir/$plugin_id/addon.xml"
+    sed '1d' "$project_dir/$repository_id/addon.xml"
     printf '%s\n' '</addons>'
 } > "$site_dir/radio-x-addons.xml"
 
